@@ -1,11 +1,11 @@
 <a href="https://redcarpg.github.io/">
-  <img src="https://raw.githubusercontent.com/RedCarpG/assets/main/brand/banner.png" alt="Peng Gao: AI tools, games, pixel art" width="100%">
+  <img src="https://raw.githubusercontent.com/RedCarpG/assets/main/brand/banner.png" alt="Peng Gao: AI tools, games, graphic design" width="100%">
 </a>
 
 ### Hi, I'm Peng 👋
 
-I'm a developer and designer. I make **AI tools**, **games** and **pixel art**, and I like to do
-the whole thing myself: the idea, the interface, the code and the art.
+I'm a developer and graphic designer. I make **AI tools**, **games** and **graphic design**, pixel
+art included, and I like to do the whole thing myself: the idea, the interface, the code and the art.
 
 🖥 [Portfolio](https://redcarpg.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/peng-gao-fr/) · 📫 peng.gao1102@gmail.com
 
@@ -68,7 +68,7 @@ the whole thing myself: the idea, the interface, the code and the art.
 ## About me
 
 - 💻 **Code**: mostly `TypeScript` / `React` and `Python`; also `Java` and `C/C++`
-- 🎨 **Design**: `Figma`, `Photoshop`, `Illustrator`, `Premiere`, and pixel art in `Aseprite`
+- 🎨 **Design**: posters, e-commerce banners and illustration in `Photoshop` and `Illustrator`, interfaces and vector scenes in `Figma`, pixel art in `Aseprite`, video in `Premiere`. [See the design work](https://redcarpg.github.io/#/works?section=design)
 - 🎓 **Studies**: engineering at Ocean University of China and Polytech Nantes, with machine learning projects on image quality and on embedded sensors
 - 🎮 **Away from the keyboard**: League of Legends since season 2, RTS games like AoE and StarCraft, keyboard 🎹 and guitar 🎸, boxing 🥊 and fencing 🤺
 
