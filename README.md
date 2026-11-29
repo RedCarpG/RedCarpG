@@ -60,7 +60,7 @@ art included, and I like to do the whole thing myself: the idea, the interface, 
 
 | Project | What it is |
 | ------- | ---------- |
-| 🖼 [Website-Portfolio](https://github.com/RedCarpG/Website-Portfolio) | My portfolio site, with an ink-wash scene I drew in Figma and animate on scroll. [Visit](https://redcarpg.github.io/) |
+| 🖼 [Portfolio site](https://github.com/RedCarpG/RedCarpG.github.io) | My portfolio site, with an ink-wash scene I drew in Figma and animate on scroll. [Visit](https://redcarpg.github.io/) |
 | 💬 [Website-Chat_Demo](https://github.com/RedCarpG/Website-Chat_Demo) | A real-time chat room in Next.js and Firebase. [Say hi](https://website-chat-demo.vercel.app/global) |
 | ⭕ [Tic Tac Toe](https://github.com/RedCarpG/JavaScript-Game-TicTacToe) | Tic-tac-toe in the browser, with pieces and cursors I designed. [Play](https://redcarpg.github.io/JavaScript-Game-TicTacToe/) |
 | 🤖 [Discord AI bot](https://github.com/RedCarpG/cirra-discord) | A Discord bot with the OpenAI API |
